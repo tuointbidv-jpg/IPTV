@@ -8,6 +8,7 @@ https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u
 https://1.org.vn/vmttv hoặc https://263.org.vn/vmttv
 https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/vmttv
 https://iptv-org.github.io/iptv/languages/vie.m3u
+https://tinyurl.com/vmttvchatting
 https://iptv-org.github.io/iptv/countries/vn.m3u
 https://raw.githubusercontent.com/tuointbidv-jpg/IPTV/refs/heads/main/coban.m3u
 https://raw.githubusercontent.com/tuointbidv-jpg/IPTV/refs/heads/main/iptv.m3u
