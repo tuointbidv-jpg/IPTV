@@ -7,6 +7,7 @@ Bạn có copy các playlist này vào IPTV M3U IPTV Live Channel VLC Tunvio,...
 https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u
 https://1.org.vn/vmttv hoặc https://263.org.vn/vmttv
 https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/main/vmttv
+https://tinyurl.com/kenhtv5
 https://iptv-org.github.io/iptv/languages/vie.m3u
 https://raw.githubusercontent.com/vuminhthanhd/vuminhthanh12/main/vmttv
 https://tinyurl.com/vmttvchatting
