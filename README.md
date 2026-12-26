@@ -17,8 +17,9 @@ https://raw.githubusercontent.com/tuointbidv-jpg/IPTV/refs/heads/main/iptv.m3u
 https://github.com/hakison/xiaomi/releases/download/khoapp1/oktv.m3u
 Link IPTV Của FPT
 https://tv.close.vn/http.m3u
-Link IPTV Của Viettel
+Link IPTV Của Film4k
 https://film4k.pl/api/m3u/9c9b5d6c11ea2876c2237a462759cf28/playlist.m3u
+https://film4k.net/api/m3u/9c9b5d6c11ea2876c2237a462759cf28/playlist.m3u
 Link IPTV cho ae thích xem các kênh của VTV
 https://raw.githubusercontent.com/tuointbidv-jpg/IPTV/refs/heads/main/vtv.m3u
 Link IPTV Xem Thể Thao
